@@ -39,3 +39,7 @@ Use photographs you own or are authorized to use. Third-party input and model li
 Created by Maksim Pershikov.
 
 [Issues](https://github.com/tempchar01/Materio/issues) · [Releases](https://github.com/tempchar01/Materio/releases)
+
+## Support development
+
+If you would like to support Materio's development: [Support on Lava.top ♥](https://app.lava.top/tempchar).
