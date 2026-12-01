@@ -39,3 +39,7 @@ Materio находится на стадии рабочего прототипа
 Created by Maksim Pershikov.
 
 [Обратная связь](https://github.com/tempchar01/Materio/issues) · [Релизы](https://github.com/tempchar01/Materio/releases)
+
+## Поддержать разработку
+
+Если хотите поддержать развитие Materio: [Поддержать на Lava.top ♥](https://app.lava.top/tempchar).
