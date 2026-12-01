@@ -1,45 +1,40 @@
 # Materio
 
-**The world is your material library.**
-
 [English](README.md) | [Русский](README.ru.md)
 
-**Don't search. Create.**
+**The world is your material library.**
 
-Materio is a local PBR material studio designed to turn your own surface photographs into digital materials. Spend less time searching for textures and buying asset packs. Build your own material library instead.
+Why spend hours looking for the right texture when you can make your own?
+
+Take a photo of wood, stone, metal or any other surface and turn it into a material for your 3D projects. Build your own collection instead of buying texture packs and searching through asset libraries.
+
+Materio runs on your computer. No subscription or cloud account required.
 
 ## Features
 
-- Import surface photographs and generate Albedo, Normal, Roughness, Height, Ambient Occlusion and Metallic maps.
-- Preview materials on a sphere, cube or plane in 3D.
-- Export texture maps as PNG.
-- Local processing without mandatory cloud services.
-- English and Russian interface; light and dark themes.
-
-## In development
-
-Materio is currently a Windows development prototype. AI-assisted material reconstruction, improved seamless tiling, a material library, batch processing and export profiles for Blender, Godot, Unity and Unreal Engine are planned.
-
-The goal is a free application without subscriptions. No public release is available yet.
+- Create six PBR maps: Albedo, Normal, Roughness, Height, AO and Metallic.
+- Preview materials in 3D on a sphere, cube or plane.
+- Export maps as PNG.
+- English and Russian, light and dark themes.
 
 ## Screenshots
 
-<!-- Add approved screenshots here. -->
+<!-- Screenshots coming soon -->
 
 ## Video
 
-<!-- Add the official demonstration video here. -->
+<!-- Demo video coming soon -->
 
-## Usage rights
+## Development
 
-Use photographs you own or are authorized to use. Third-party input and model license conditions may apply. Generated maps are estimates, not physical measurements.
+Materio is currently in development for Windows. AI-assisted material creation, better seamless textures, batch processing and a material library are planned, along with export presets for Blender, Godot, Unity and Unreal Engine.
+
+The app is intended to be free. No public release yet.
+
+Use your own photos or images you have permission to use. License terms may apply to third-party images and models. PBR maps are estimates, not physical measurements.
 
 ## Author
 
 Created by Maksim Pershikov.
 
-[Issues](https://github.com/tempchar01/Materio/issues) · [Releases](https://github.com/tempchar01/Materio/releases)
-
-## Support development
-
-If you would like to support Materio's development: [Support on Lava.top ♥](https://app.lava.top/tempchar).
+[Support development ♥](https://app.lava.top/tempchar) · [Issues](https://github.com/tempchar01/Materio/issues) · [Releases](https://github.com/tempchar01/Materio/releases)
